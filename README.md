@@ -1,7 +1,9 @@
 # Mockphine Homebrew tap
 
 ```sh
-brew install --cask mockphine/tap/mockphine
+brew tap mockphineapp/tap
+brew trust mockphineapp/tap
+brew install --cask mockphineapp/tap/mockphine
 ```
 
 This installs Mockphine.app and links the bundled `mockphine` CLI. After that, the app updates itself through Sparkle.
